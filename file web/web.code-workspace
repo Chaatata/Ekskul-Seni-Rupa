@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": "../../../../webbsite"
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501
+	}
+}
